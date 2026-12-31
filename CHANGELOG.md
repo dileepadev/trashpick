@@ -13,11 +13,22 @@ Changes are organized into the following categories:
 
 - Changes for the next release are available in development branches.
 
-## [v1.0.0] - December 31, 2026
+## [v1.0.0] - 2026-12-31
 
-- **Added:** First tagged release of TrashPick Mobile App on GitHub. The project was first released on July 30, 2021.
-- **Changed:** Clean re-upload to new GitHub account for migration purposes.
-- **Fixed:** Minor compatibility fixes to ensure the project runs correctly in the current environment.
+### Added - v1.0.0
+
+- First tagged release of TrashPick Mobile App on GitHub. The project was first released on July 30, 2021.
+- Accounts for Trash Pickers and Trash Collectors.
+- Posting trash for pick-up with its location, and a list of trash to be collected.
+- Recycling center list and articles about waste disposal.
+
+### Changed - v1.0.0
+
+- Clean re-upload to new GitHub account for migration purposes.
+
+### Fixed - v1.0.0
+
+- Minor compatibility fixes to ensure the project runs correctly in the current environment.
 
 <!-- e.g., -->
 <!-- Unreleased -->
