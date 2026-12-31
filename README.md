@@ -31,6 +31,7 @@ Initial release date - July 30, 2021
 >
 > **Initial release date:** July 30, 2021  
 > **Migration date:** December 30, 2025  
+> **First tagged release (v1.0.0):** December 31, 2026  
 > **Last review date:** December 31, 2025
 
 ## 💡 Deployment
